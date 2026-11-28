@@ -3286,3 +3286,11 @@
 - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
 - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 
+## 2026-11-28 19:25 UTC
+
+- [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
+
