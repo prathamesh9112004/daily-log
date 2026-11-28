@@ -3294,3 +3294,11 @@
 - [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 - [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
 
+## 2026-11-28 22:25 UTC
+
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+- [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+
