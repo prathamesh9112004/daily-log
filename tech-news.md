@@ -3310,3 +3310,11 @@
 - [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 - [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 
+## 2026-11-29 16:52 UTC
+
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
+- [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
+- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+
