@@ -3318,3 +3318,11 @@
 - [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 - [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 
+## 2026-11-29 19:47 UTC
+
+- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+
