@@ -3326,3 +3326,11 @@
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 - [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 
+## 2026-11-29 22:34 UTC
+
+- [I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)
+- [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
+- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+- [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+
