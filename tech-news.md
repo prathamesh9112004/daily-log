@@ -3342,3 +3342,11 @@
 - [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 - [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 
+## 2026-11-30 21:07 UTC
+
+- [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
+- [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+- [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+
