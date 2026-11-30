@@ -3334,3 +3334,11 @@
 - [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 - [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 
+## 2026-11-30 12:26 UTC
+
+- [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
+- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+
