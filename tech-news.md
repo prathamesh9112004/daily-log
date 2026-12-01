@@ -3350,3 +3350,11 @@
 - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
 - [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
 
+## 2026-12-01 00:46 UTC
+
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
+- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+
