@@ -3358,3 +3358,11 @@
 - [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
 - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
 
+## 2026-12-01 06:34 UTC
+
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
+- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+- [Red heads are linked to a mutation that makes them resistant to anesthesia (2024)](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)
+
