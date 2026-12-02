@@ -3374,3 +3374,11 @@
 - [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
 
+## 2026-12-02 05:38 UTC
+
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
+- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
+- [OpenMono: The open-source mono font](https://openmono.com/)
+- [Advent of Code 2026](https://adventofcode.com/)
+
