@@ -3422,3 +3422,11 @@
 - [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
 - [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
+## 2026-12-03 17:57 UTC
+
+- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
+- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+- [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
+
