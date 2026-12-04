@@ -3430,3 +3430,11 @@
 - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
 - [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
 
+## 2026-12-04 03:36 UTC
+
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+
