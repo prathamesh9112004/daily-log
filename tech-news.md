@@ -3438,3 +3438,11 @@
 - [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
 - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
 
+## 2026-12-04 16:49 UTC
+
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [HN Jobs Trends](https://hnjobs.mathieularose.com/)
+- [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
+- [Got PQC?](https://www.gotpqc.com)
+
