@@ -3446,3 +3446,11 @@
 - [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
 - [Got PQC?](https://www.gotpqc.com)
 
+## 2026-12-04 20:11 UTC
+
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
+- [Rare books destroyed in freakish truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+
