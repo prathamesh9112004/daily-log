@@ -3470,3 +3470,11 @@
 - [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
 - [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
 
+## 2026-12-05 16:59 UTC
+
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+- [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+
