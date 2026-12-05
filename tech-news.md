@@ -3478,3 +3478,11 @@
 - [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
 - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
 
+## 2026-12-05 19:44 UTC
+
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+
