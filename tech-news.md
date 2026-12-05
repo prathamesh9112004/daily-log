@@ -3486,3 +3486,11 @@
 - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
 - [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
 
+## 2026-12-05 22:38 UTC
+
+- [RSS Still Works](https://toolbox.rss.here.now/)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
+- [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+
