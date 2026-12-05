@@ -3462,3 +3462,11 @@
 - [Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
 - [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
 
+## 2026-12-05 11:15 UTC
+
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
+- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
+
