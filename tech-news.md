@@ -3510,3 +3510,11 @@
 - [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
 - [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
 
+## 2026-12-06 19:44 UTC
+
+- [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+- [How fast can you break an elliptic curve?](https://ecdlp.live/)
+- [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+- [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+
