@@ -3526,3 +3526,11 @@
 - [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
 - [How fast can you break an elliptic curve?](https://ecdlp.live/)
 
+## 2026-12-07 12:13 UTC
+
+- [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+- [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+- [The smooth 4D Poincaré conjecture is apparently false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
+- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
+- [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+
