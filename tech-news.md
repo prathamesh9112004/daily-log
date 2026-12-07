@@ -3534,3 +3534,11 @@
 - [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 - [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 
+## 2026-12-07 21:40 UTC
+
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+
