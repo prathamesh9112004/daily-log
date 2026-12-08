@@ -3558,3 +3558,11 @@
 - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
 - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 
+## 2026-12-08 13:43 UTC
+
+- [HashiCorp Has Been Breached](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+- ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [Trust no single read: repairing 40-year-old Apple II floppies by majority vote](https://norsewanderer.com/blog/BlogDSK7.html)
+
