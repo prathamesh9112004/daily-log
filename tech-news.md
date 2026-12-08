@@ -3542,3 +3542,11 @@
 - [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
 
+## 2026-12-08 01:03 UTC
+
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+
