@@ -3566,3 +3566,11 @@
 - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
 - [Trust no single read: repairing 40-year-old Apple II floppies by majority vote](https://norsewanderer.com/blog/BlogDSK7.html)
 
+## 2026-12-08 20:13 UTC
+
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+- [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026)
+- [Vega](https://www.nianticspatial.com/blog/vega)
+
