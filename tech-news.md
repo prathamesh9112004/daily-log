@@ -3550,3 +3550,11 @@
 - [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
 - [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
 
+## 2026-12-08 04:52 UTC
+
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+
