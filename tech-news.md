@@ -3590,3 +3590,11 @@
 - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 
+## 2026-12-09 15:35 UTC
+
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+- [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+
