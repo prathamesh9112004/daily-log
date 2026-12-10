@@ -3606,3 +3606,11 @@
 - [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
 
+## 2026-12-10 02:04 UTC
+
+- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
+
