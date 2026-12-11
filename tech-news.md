@@ -3646,3 +3646,11 @@
 - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
 - [Evangelion UI](https://www.ff.bio/ui/evangelion)
 
+## 2026-12-11 07:58 UTC
+
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+- [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- [Evangelion UI](https://www.ff.bio/ui/evangelion)
+
