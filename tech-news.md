@@ -3638,3 +3638,11 @@
 - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
 
+## 2026-12-11 05:04 UTC
+
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+- [Evangelion UI](https://www.ff.bio/ui/evangelion)
+
