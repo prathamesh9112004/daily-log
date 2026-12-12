@@ -3662,3 +3662,11 @@
 - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 - [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
 
+## 2026-12-12 01:21 UTC
+
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+
