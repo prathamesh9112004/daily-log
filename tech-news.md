@@ -3718,3 +3718,11 @@
 - [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
 - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 
+## 2026-12-13 16:43 UTC
+
+- [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
+- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+- [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
+
