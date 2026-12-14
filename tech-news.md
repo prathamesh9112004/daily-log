@@ -3750,3 +3750,11 @@
 - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
 
+## 2026-12-14 18:01 UTC
+
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
+- [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
+- [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
+- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
+
