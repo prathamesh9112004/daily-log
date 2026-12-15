@@ -3774,3 +3774,11 @@
 - [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 - [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
 
+## 2026-12-15 12:30 UTC
+
+- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- [The rich sexual recession is getting worse](https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse)
+- [Skydive](https://openai.com/index/meet-skydive/)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+
