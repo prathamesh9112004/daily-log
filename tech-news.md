@@ -3782,3 +3782,11 @@
 - [Skydive](https://openai.com/index/meet-skydive/)
 - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 
+## 2026-12-15 22:15 UTC
+
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
+- [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
+- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
+
