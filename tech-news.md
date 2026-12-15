@@ -3766,3 +3766,11 @@
 - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 - [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 
+## 2026-12-15 09:16 UTC
+
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- [Skydive](https://openai.com/index/meet-skydive/)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+- [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
+
