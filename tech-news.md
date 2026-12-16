@@ -3798,3 +3798,11 @@
 - [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
 - [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
 
+## 2026-12-16 05:27 UTC
+
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
+
