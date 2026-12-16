@@ -3790,3 +3790,11 @@
 - [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 - [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
 
+## 2026-12-16 03:37 UTC
+
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
