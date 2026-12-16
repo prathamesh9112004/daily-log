@@ -3830,3 +3830,11 @@
 - [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 
+## 2026-12-16 20:39 UTC
+
+- [The End of Anna's Archive](https://annas-archive.gl/)
+- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
+- [Own Your Phone Initiative](https://www.ownyourphone.org/)
+
