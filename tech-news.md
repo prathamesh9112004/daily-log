@@ -3846,3 +3846,11 @@
 - [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
 
+## 2026-12-17 08:57 UTC
+
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+- [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
+- [Own Your Phone](https://www.ownyourphone.org/)
+- [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
+
