@@ -3870,3 +3870,11 @@
 - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
 - [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
 
+## 2026-12-17 20:23 UTC
+
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
+- [Claude Conjectures](https://www.anthropic.com/conjectures)
+- [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
+
