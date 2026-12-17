@@ -3854,3 +3854,11 @@
 - [Own Your Phone](https://www.ownyourphone.org/)
 - [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 
+## 2026-12-17 14:59 UTC
+
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+- [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+- [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+
