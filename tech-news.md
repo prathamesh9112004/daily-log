@@ -3902,3 +3902,11 @@
 - [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 - [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
 
+## 2026-12-18 20:24 UTC
+
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
+- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+
