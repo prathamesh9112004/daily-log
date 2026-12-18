@@ -3894,3 +3894,11 @@
 - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
 
+## 2026-12-18 17:13 UTC
+
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
+- [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+
