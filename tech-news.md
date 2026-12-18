@@ -3878,3 +3878,11 @@
 - [Claude Conjectures](https://www.anthropic.com/conjectures)
 - [Superconductivity in high-pressure hydrides confirmed near the ice point](https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides)
 
+## 2026-12-18 08:55 UTC
+
+- [The Hacker News community in your city](https://meet.hn)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+
