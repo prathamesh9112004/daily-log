@@ -3934,3 +3934,11 @@
 - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
 - [Lisperati 1000 DIY handheld computer](https://github.com/drcode/lisperati-1000-diy)
 
+## 2026-12-19 19:37 UTC
+
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
+- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
+- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
+- [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
+
