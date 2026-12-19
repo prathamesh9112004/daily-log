@@ -3918,3 +3918,11 @@
 - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
 - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 
+## 2026-12-19 13:59 UTC
+
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+- [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+- [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+
