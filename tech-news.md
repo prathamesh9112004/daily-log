@@ -3958,3 +3958,11 @@
 - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 
+## 2026-12-20 16:37 UTC
+
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+- [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
+- [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
+
