@@ -3966,3 +3966,11 @@
 - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 - [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 
+## 2026-12-20 19:51 UTC
+
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+
