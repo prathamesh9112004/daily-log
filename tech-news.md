@@ -3942,3 +3942,11 @@
 - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
 - [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
 
+## 2026-12-20 08:46 UTC
+
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+- [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+
