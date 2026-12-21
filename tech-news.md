@@ -3974,3 +3974,11 @@
 - [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 
+## 2026-12-21 09:48 UTC
+
+- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
+- [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+
