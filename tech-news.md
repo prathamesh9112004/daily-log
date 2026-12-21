@@ -3982,3 +3982,11 @@
 - [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
 - [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 
+## 2026-12-21 17:46 UTC
+
+- [Pi Roam](https://pi.dev/roam)
+- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
+- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
+
