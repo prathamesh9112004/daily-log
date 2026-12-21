@@ -3998,3 +3998,11 @@
 - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
 - [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 
+## 2026-12-21 22:52 UTC
+
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)
+- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
+- [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
+- [Pi Roam](https://pi.dev/roam)
+
