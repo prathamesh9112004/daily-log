@@ -3990,3 +3990,11 @@
 - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 - [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
 
+## 2026-12-21 20:39 UTC
+
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+- [Pi Roam](https://pi.dev/roam)
+- [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
+- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
+
