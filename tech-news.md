@@ -4014,3 +4014,11 @@
 - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 
+## 2026-12-22 15:43 UTC
+
+- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+- [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
+- ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+
