@@ -4046,3 +4046,11 @@
 - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
 
+## 2026-12-23 15:39 UTC
+
+- [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+- [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
+- [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
+
