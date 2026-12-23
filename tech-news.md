@@ -4062,3 +4062,11 @@
 - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
 
+## 2026-12-23 21:08 UTC
+
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+
