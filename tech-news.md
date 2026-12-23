@@ -4038,3 +4038,11 @@
 - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 - [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 
+## 2026-12-23 09:14 UTC
+
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+
