@@ -4054,3 +4054,11 @@
 - [Is Technological Stagnation Behind Construction's Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
 - [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
 
+## 2026-12-23 18:30 UTC
+
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+
