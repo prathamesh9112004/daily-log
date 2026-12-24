@@ -4070,3 +4070,11 @@
 - [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 
+## 2026-12-24 09:31 UTC
+
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+- [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
+- [New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)
+
