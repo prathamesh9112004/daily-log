@@ -4118,3 +4118,11 @@
 - [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
 - [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
 
+## 2026-12-25 18:10 UTC
+
+- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+- [The Grug Brained Developer (2022)](https://grugbrain.dev/)
+- [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
+- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
+
