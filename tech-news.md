@@ -4110,3 +4110,11 @@
 - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
 - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 
+## 2026-12-25 15:36 UTC
+
+- [The Grug Brained Developer](https://grugbrain.dev/)
+- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+- [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
+- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
+- [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847)
+
