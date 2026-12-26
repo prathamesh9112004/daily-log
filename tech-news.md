@@ -4142,3 +4142,11 @@
 - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
 - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 
+## 2026-12-26 14:48 UTC
+
+- [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
+- [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+- [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
+
