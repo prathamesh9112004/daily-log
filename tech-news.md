@@ -4150,3 +4150,11 @@
 - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
 
+## 2026-12-26 17:12 UTC
+
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+- [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
+- [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
+- [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
+
