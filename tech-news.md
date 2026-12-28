@@ -4214,3 +4214,11 @@
 - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
 
+## 2026-12-28 21:52 UTC
+
+- [Time to DeClaude](https://de-claude.net/)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+
