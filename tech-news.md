@@ -4198,3 +4198,11 @@
 - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 
+## 2026-12-28 10:28 UTC
+
+- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
+- [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
+- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+
