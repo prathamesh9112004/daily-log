@@ -4206,3 +4206,11 @@
 - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
+## 2026-12-28 18:51 UTC
+
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
+
