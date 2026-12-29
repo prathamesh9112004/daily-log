@@ -4230,3 +4230,11 @@
 - [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
 - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
 
+## 2026-12-29 10:06 UTC
+
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- [OpenRouter for Uncensored Models](https://openuncensored.com)
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+
