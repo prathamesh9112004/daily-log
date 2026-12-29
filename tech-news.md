@@ -4222,3 +4222,11 @@
 - [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
 - [Claymation with Three.js](https://github.com/fournarin/claymation)
 
+## 2026-12-29 00:33 UTC
+
+- [Time to DeClaude](https://de-claude.net/)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
+- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)
+
