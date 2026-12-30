@@ -4286,3 +4286,11 @@
 - [Embracing USB-C](https://chuck.is/usb-c/)
 - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 
+## 2026-12-30 21:54 UTC
+
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+
