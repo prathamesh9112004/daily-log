@@ -4278,3 +4278,11 @@
 - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 - [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 
+## 2026-12-30 18:55 UTC
+
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- [Embracing USB-C](https://chuck.is/usb-c/)
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+
