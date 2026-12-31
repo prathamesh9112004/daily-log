@@ -4310,3 +4310,11 @@
 - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
 - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 
+## 2026-12-31 19:20 UTC
+
+- [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
+- [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+
