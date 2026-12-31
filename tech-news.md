@@ -4302,3 +4302,11 @@
 - [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 - [Computer, Please](https://computerplease.dev/)
 
+## 2026-12-31 16:13 UTC
+
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+- [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
+- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+
