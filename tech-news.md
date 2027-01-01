@@ -4326,3 +4326,11 @@
 - [Humans will walk on the Moon again before HS2 is finished](https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished)
 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
+## 2027-01-01 10:20 UTC
+
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+
