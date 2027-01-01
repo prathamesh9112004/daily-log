@@ -4334,3 +4334,11 @@
 - [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
 - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
 
+## 2027-01-01 16:31 UTC
+
+- [Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027)
+
