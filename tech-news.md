@@ -4366,3 +4366,11 @@
 - [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
 - [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/)
 
+## 2027-01-02 15:14 UTC
+
+- [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
+
